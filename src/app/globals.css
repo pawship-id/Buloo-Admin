@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/*
+  Palet Buloo — sama dengan PawCRM-Frontend (src/styles/globals.css), supaya
+  dashboard admin terasa satu keluarga. Navy = warna kerja, oranye = aksen
+  (isi, bukan teks).
+*/
+:root {
+  --navy-900: #0e1d38;
+  --navy-800: #14284b;
+  --navy-700: #1e3a6b;
+  --navy-600: #2b4e8c;
+  --navy-100: #e9eff9;
+  --navy-50: #f6f8fc;
+  --orange-700: #b96a05;
+  --orange-500: #f5921e;
+  --orange-100: #fff6ea;
+
+  --background: var(--navy-50);
+  --foreground: var(--navy-800);
+  --surface: #ffffff;
+  --border: #dfe5ef;
+  --muted: #5b6b87;
+  --primary: var(--navy-700);
+  --primary-hover: var(--navy-600);
+  --secondary: var(--orange-500);
+  --success: #0f6b49;
+  --success-fill: #178a5f;
+  --warning: var(--orange-700);
+  --danger: #d64545;
+  --danger-ink: #b3312f;
+  --tint-neutral: #eef1f6;
+  --tint-info: var(--navy-100);
+  --tint-success: #e4f3ec;
+  --tint-warning: var(--orange-100);
+  --tint-danger: #fbeaea;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-success: var(--success);
+  --color-success-fill: var(--success-fill);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-danger-ink: var(--danger-ink);
+  --color-tint-neutral: var(--tint-neutral);
+  --color-tint-info: var(--tint-info);
+  --color-tint-success: var(--tint-success);
+  --color-tint-warning: var(--tint-warning);
+  --color-tint-danger: var(--tint-danger);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-navy-100: var(--navy-100);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+:focus-visible {
+  outline: 2px solid var(--orange-500);
+  outline-offset: 2px;
+}
